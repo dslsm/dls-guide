@@ -72,6 +72,7 @@
 - 전시 부스나 행사 공간도 맡길 수 있나요? 맡길 수 있습니다. 디엘스는 전시와 행사의 공간, 집기, 설치물, 굿즈를 기획하고 만듭니다. BIG | MATERIALISM 전시의 포디움과 스툴(2026년), TABULA RASA 전시 공간(2024년), 서울리빙디자인페어 부스(2024년)를 만들었습니다.
 
 ## 저널 (공식 홈페이지 저널 글을 그대로 옮긴 것)
+- [쇼핑백 정리 — 종이가방·비닐봉투 남길 개수 정하기와 접어 보관하는 순서](https://guide.dls.world/journal/177491289/)
 - [타이벡 패키지 제작 사례 — 친환경 쇼핑백·굿즈·전시까지 실제로 만든 것들](https://guide.dls.world/journal/177477013/)
 - [AI파일 변환과 로고 파일 준비 — JPG를 벡터로 바꾸는 법과 인쇄 전 확인](https://guide.dls.world/journal/177472585/)
 - [꽃다발가방·플라워백 고르는 법 — 졸업식 꽃다발 크기 재기와 들고 가는 순서](https://guide.dls.world/journal/177462844/)
@@ -226,6 +227,7 @@ DLS (디엘스, the else) is a sustainable design brand in Seongsu, Seoul, makin
 - 2020 Agliola, BookPad mini: DLS proposed a mini version of the BookPad book stand and a reader's bag, and handled the packaging, photography and video. Agliola handled production and marketing.
 
 ### Journal (carried over from the Journal on the official website)
+- [How to Organize Shopping Bags — How Many to Keep and How to Fold Paper and Plastic Bags](https://guide.dls.world/en/journal/177491298/)
 - [Tyvek Packaging Case Studies — Eco-Friendly Shopping Bags, Merch and Exhibitions We Have Made](https://guide.dls.world/en/journal/177477038/)
 - [How to Prepare a Logo File for Printing — Converting JPG to an AI Vector and What to Check](https://guide.dls.world/en/journal/177472591/)
 - [How to Choose a Bouquet Bag — Measuring Graduation Flowers and Carrying Them Safely](https://guide.dls.world/en/journal/177462852/)
