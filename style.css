@@ -58,6 +58,7 @@ main>.wrap{padding-top:96px}
 .sh p{margin-top:10px;color:var(--mute);font-size:16px;line-height:1.65}
 .sticky .sh{position:sticky;top:32px}
 .sb>p{max-width:40em}
+.sb{min-width:0}
 
 /* 표 */
 table{width:100%;border-collapse:collapse;text-align:left}
@@ -154,6 +155,31 @@ footer{margin-top:120px}
  .cases{grid-template-columns:1fr 1fr}
  .spec dl{grid-template-columns:1fr 1fr}
 }
+/* 저널 */
+.jl{list-style:none;border-top:2px solid #000}
+.jl li{display:flex;justify-content:space-between;align-items:baseline;gap:32px;padding:15px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.jl a{text-decoration:none;font-weight:500}
+.jl a:hover{text-decoration:underline;text-decoration-color:var(--org);text-decoration-thickness:2px}
+.jl time{color:var(--mute);font-size:15px;white-space:nowrap}
+.head.art h1{font-size:clamp(27px,3.1vw,42px);line-height:1.38;max-width:24em}
+.pm{font-size:15.5px;line-height:1.65}
+.pm dt{color:var(--mute);margin-top:16px}.pm dt:first-child{margin-top:0}
+.prose{max-width:44em}
+.prose>*+*{margin-top:18px}
+.prose h2{margin-top:60px;padding-top:22px;border-top:2px solid #000}
+.prose h2+*{margin-top:16px}
+.prose h3{margin-top:36px}
+.prose ul,.prose ol{padding-left:1.35em}
+.prose li+li{margin-top:6px}
+.prose a{text-decoration-color:var(--org);text-decoration-thickness:2px}
+.prose blockquote{border-left:3px solid var(--org);padding-left:18px}
+.jt{overflow-x:auto;margin-top:24px}
+.jt table{font-size:16px}
+.jt th:first-child{width:auto}
+.jt thead th{white-space:normal}
+.jt tbody td,.jt tbody th{padding:13px 20px 13px 0}
+.prose .after{margin-top:56px}
+
 @media (max-width:900px){
  .hero{grid-template-columns:1fr}.hero-t{padding:40px 32px 44px}
  .hero-p img{aspect-ratio:4/5}.hero-p figcaption{padding:12px 32px 20px}
@@ -167,7 +193,9 @@ footer{margin-top:120px}
  .wrap{padding-left:20px;padding-right:20px}main>.wrap{padding-top:64px}
  .top{padding:14px 20px 12px;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
  .top nav{order:3;flex-basis:100%;display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;gap:2px 22px;font-size:15px}
- .top nav a:nth-child(5){grid-column:2/4;justify-self:start}
+ .jl li{display:block}.jl time{display:block;margin-top:2px}
+ .jt table{min-width:520px;font-size:15px}.jt thead th{white-space:nowrap}
+ .prose h2{margin-top:48px}
  .side{gap:16px}.out{font-size:14px;padding:6px 12px}
  .hero-t{padding:28px 20px 36px}.hero-t .lead{font-size:16.5px;margin-top:20px}
  .hero-p figcaption{padding:12px 20px 20px}
@@ -179,12 +207,12 @@ footer{margin-top:120px}
  .lav{margin-top:64px;padding:48px 0 40px}.scale svg{min-width:900px}
  .steps{grid-template-columns:1fr}
  blockquote{padding:24px 22px;font-size:18px}
- thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
- table,tbody{display:block}.tw{border-top:2px solid #000}
- tbody tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
- tbody th,tbody td{display:grid;grid-template-columns:86px 1fr;gap:12px;border:0;padding:3px 0;width:auto}
+ .tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .tw table,.tw tbody{display:block}.tw{border-top:2px solid #000}
+ .tw tbody tr{display:block;padding:16px 0;border-bottom:1px solid var(--line)}
+ .tw tbody th,.tw tbody td{display:grid;grid-template-columns:86px 1fr;gap:12px;border:0;padding:3px 0;width:auto}
  .tw tbody th:first-child,.tw tbody td{width:auto}
- tbody th::before,tbody td::before{content:attr(data-l);color:var(--mute);font-weight:400;font-size:14.5px;line-height:1.75}
+ .tw tbody th::before,.tw tbody td::before{content:attr(data-l);color:var(--mute);font-weight:400;font-size:14.5px;line-height:1.75}
  .ask{padding:36px 20px}.foot{padding:32px 20px 56px}
  footer{margin-top:80px}.p-faq main>.wrap{padding-top:40px}
 }
