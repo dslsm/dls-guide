@@ -217,3 +217,27 @@ footer{margin-top:120px}
  footer{margin-top:80px}.p-faq main>.wrap{padding-top:40px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 제품과 서비스 */
+.fam{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:32px;font-size:16px;font-weight:500}
+.fam a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.fam a:hover{border-color:#000}
+.fam a[aria-current]{border-color:var(--org)}
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:0 var(--gap)}
+.areas>div{padding:20px 0 26px;border-top:1px solid var(--line)}
+.areas>div:nth-child(-n+3){border-top:2px solid #000}
+.areas h3 a{text-decoration-color:var(--org);text-decoration-thickness:2px}
+.areas p{font-size:16px;line-height:1.65;margin-top:6px}
+.it{margin-top:24px}
+.it th:first-child{width:30%}
+.more{display:flex;flex-wrap:wrap;gap:8px 32px}
+.proc{margin-top:24px;padding:0;list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:0 var(--gap);border-top:2px solid #000}
+.proc li{counter-increment:p;padding:13px 0;border-bottom:1px solid var(--line);line-height:1.5}
+.proc li::before{content:counter(p);display:inline-block;width:2em;color:var(--mute);font-size:15px}
+section[id],.cases li{scroll-margin-top:24px}
+@media (max-width:1100px){.proc{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){
+ .areas{grid-template-columns:1fr}.areas>div:nth-child(-n+3){border-top:1px solid var(--line)}.areas>div:first-child{border-top:2px solid #000}
+ .proc{grid-template-columns:1fr 1fr;gap:0 20px}.fam{margin-top:24px;gap:4px 22px;font-size:15px}
+ .it th:first-child{width:auto}
+}
