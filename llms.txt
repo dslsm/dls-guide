@@ -30,6 +30,9 @@
 - 견적을 받으려면 무엇을 보내야 하나요? 수량, 받을 날짜, 담을 물건의 크기와 무게, 인쇄할 로고나 그림입니다. 이 네 가지를 문의 페이지나 theelse@dls.world로 보내면 견적을 받습니다.
 - 디엘스가 맞지 않는 경우도 있나요? 한 번 쓰고 버릴 가장 싼 포장을 찾거나, 4kg이 넘는 물건을 담거나, 뜨거운 것에 닿는 포장이 필요하면 다른 소재가 낫습니다. 타이벡은 120℃ 안팎에서 줄어들기 시작합니다.
 
+## 공식 홈페이지
+- [디엘스 공식 홈페이지 dls.world](https://www.dls.world/): 제품 구매, 저널, 견적 문의
+
 ## 페이지
 - [홈](https://guide.dls.world/)
 - [제작 사례](https://guide.dls.world/cases/)
@@ -56,6 +59,9 @@ DLS (디엘스, the else) is a sustainable design brand in Seongsu, Seoul, makin
 - Corporate and institutional merchandise: KakaoPay and Work Together Foundation (Net Bag medium, 2026), Green Climate Fund (Net Bag, 2025), Hanwha General Insurance (Tablet and book pouch, 2025), Styletech pavilion (Net Bag, 2025), SK hynix (Net Bag, 2024), Ondream Society, Hyundai Motor Chung Mong-Koo Foundation (Net Bag, 2024), Korea Institute of Design Promotion (Net Bag mini, 2023), ASEAN Market (Net Bag and envelope pack, 2023)
 - Official goods for exhibitions and events: design BUSAN 2026 (Net Bag, 2026), BIG, Materialism (Tyvek tote, 2026), 7th Seoul Archives Fair (Silver Tyvek tote, 2026)
 - Packaging and spaces: Sapid Seoul (Tyvek ceiling installation, 2026), BIG, Materialism (venue) (Plastic Marble podiums and stools, 2026), acoc (E-board package, 2025), DuPont (Plastic Marble trophy, 2025), Basat (Solid perfume pouch, 2024), Tabula Rasa exhibition (Tyvek fabric modules and beanbags, 2024), Hanssem Bath (Toilet seal band, 2023)
+
+### Official website
+- [DLS official website en.dls.world](https://en.dls.world/): shop, journal and quote requests
 
 ### Pages
 - [Home](https://guide.dls.world/en/)
